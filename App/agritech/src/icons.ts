@@ -1,0 +1,26 @@
+// Individual entry points keep unused icons out of the Metro bundle.
+export { default as ArrowLeft } from 'lucide-react-native/icons/arrow-left';
+export { default as Banknote } from 'lucide-react-native/icons/banknote';
+export { default as CircleAlert } from 'lucide-react-native/icons/circle-alert';
+export { default as CircleCheck } from 'lucide-react-native/icons/circle-check';
+export { default as Clock } from 'lucide-react-native/icons/clock';
+export { default as CreditCard } from 'lucide-react-native/icons/credit-card';
+export { default as Droplet } from 'lucide-react-native/icons/droplet';
+export { default as HardHat } from 'lucide-react-native/icons/hard-hat';
+export { default as House } from 'lucide-react-native/icons/house';
+export { default as Leaf } from 'lucide-react-native/icons/leaf';
+export { default as LogOut } from 'lucide-react-native/icons/log-out';
+export { default as MapPin } from 'lucide-react-native/icons/map-pin';
+export { default as Minus } from 'lucide-react-native/icons/minus';
+export { default as Pencil } from 'lucide-react-native/icons/pencil';
+export { default as Pickaxe } from 'lucide-react-native/icons/pickaxe';
+export { default as Plus } from 'lucide-react-native/icons/plus';
+export { default as Scissors } from 'lucide-react-native/icons/scissors';
+export { default as Search } from 'lucide-react-native/icons/search';
+export { default as Sprout } from 'lucide-react-native/icons/sprout';
+export { default as Tractor } from 'lucide-react-native/icons/tractor';
+export { default as User } from 'lucide-react-native/icons/user';
+export { default as UserRound } from 'lucide-react-native/icons/user-round';
+export { default as Users } from 'lucide-react-native/icons/users';
+export { default as Wrench } from 'lucide-react-native/icons/wrench';
+export { default as X } from 'lucide-react-native/icons/x';
